@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ApostaMáxima - Sua Casa de Apostas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>ApostaMáxima</h1>
+  </header>
+  <main>
+    <aside class="sidebar">
+      <ul>
+        <li>Segunda</li>
+        <li>Terça</li>
+        <li>Quarta</li>
+        <li>Quinta</li>
+        <li>Sexta</li>
+        <li>Sábado</li>
+        <li>Domingo</li>
+      </ul>
+    </aside>
+    <section class="games-list" id="games-list">
+      <!-- Jogos serão inseridos aqui -->
+    </section>
+    <aside class="bet-slip">
+      <h2>Boletim de Aposta</h2>
+      <div id="selected-bets"></div>
+      <input type="number" id="stake" placeholder="Valor da aposta" />
+      <button onclick="finalizarAposta()">Finalizar Aposta</button>
+      <div id="codigo-pagamento" style="display:none;"></div>
+    </aside>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
